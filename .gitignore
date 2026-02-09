@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+.next/
+*.log
+.DS_Store
+.vscode-test/
+*.vsix
+extension/media/
+shared/dist/
+web/out/
+web/.next/

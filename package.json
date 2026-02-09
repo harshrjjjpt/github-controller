@@ -1,0 +1,21 @@
+{
+  "name": "git-controller",
+  "version": "0.0.1",
+  "description": "A polished Git UX using Next.js UI in VS Code Webview",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:shared && npm run build:web && npm run build:extension",
+    "build:shared": "cd shared && npm install && npm run build",
+    "build:web": "cd web && npm install && npm run build && npm run copy:to-extension",
+    "build:extension": "cd extension && npm install && npm run compile",
+    "copy:to-extension": "cd web && npm run copy:to-extension",
+    "watch": "npm run watch:shared & npm run watch:web & npm run watch:extension",
+    "watch:shared": "cd shared && npm run watch",
+    "watch:web": "cd web && npm run dev",
+    "watch:extension": "cd extension && npm run watch",
+    "install:all": "npm run build:shared && cd web && npm install && cd ../extension && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
